@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Temp files
+temp_image.png
+*.tmp
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
